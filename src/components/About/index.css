@@ -1,0 +1,20 @@
+.about-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.about-sm-img {
+  width: 100%;
+}
+.about-lg-img {
+  display: none;
+  width: 100%;
+}
+@media (min-width: 768px) {
+  .about-sm-img {
+    display: none;
+  }
+  .about-lg-img {
+    display: block;
+  }
+}
